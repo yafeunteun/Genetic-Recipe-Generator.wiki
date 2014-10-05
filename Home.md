@@ -16,4 +16,4 @@ A mutation works by taking a random ingredient and increasing or decreasing the 
 Finally, we re-calculate the scores for each menu, sort them, and show the best one in the table.
 
 # Next objective
-The next objective is to use the database from the USDA for the ingredients and their nutritional informations. Currently we're able to download the whole database as html files (it takes hours... ;)) and to convert each html file into a serialized Ingredient object written in an xml file. The program allowing to convert will be available on this repository soon (3-4 days at most from today 05/10/2014), I've coded all day long I'm tired ;)
+The next objective is to use the database from the [USDA](http://ndb.nal.usda.gov/ndb/) for the ingredients and their nutritional informations. Currently we're able to download the whole database as html files (it takes hours... ;)) and to convert each html file into a serialized Ingredient object written in an xml file. The program allowing to convert will be available on this repository soon (3-4 days at most from today 05/10/2014), I've coded all day long I'm tired ;)
